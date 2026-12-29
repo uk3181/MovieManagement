@@ -1,0 +1,279 @@
+@charset "UTF-8";
+
+/* 기본 설정 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Sans KR', sans-serif;
+    background-color: #f5f6fa;
+    color: #333;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* 메인 제목 */
+h1 {
+    text-align: center;
+    font-size: 26px;
+    margin: 20px 0 35px;
+    color: #222;
+}
+
+/* 소제목 */
+h2 {
+    max-width: 800px;
+    margin: 30px auto 15px;
+    font-size: 20px;
+    color: #34495e;
+    border-left: 5px solid #3498db;
+    padding-left: 12px;
+}
+
+/* 기본 테이블 */
+table:not(.SeatsTable) {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto 25px;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07);
+}
+
+table:not(.SeatsTable) td {
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+table:not(.SeatsTable) td:first-child {
+    width: 25%;
+    background-color: #f0f4f8;
+    font-weight: bold;
+    color: #34495e;
+}
+
+/* 입력 필드 */
+input[type="text"],
+select {
+    width: 100%;
+    max-width: 350px;
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+}
+
+input[type="text"]:focus,
+select:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 4px rgba(52, 152, 219, 0.3);
+}
+
+/* 체크박스 및 라디오 */
+input[type="checkbox"],
+input[type="radio"] {
+    accent-color: #3498db;
+    cursor: pointer;
+    margin-right: 4px;
+}
+
+label {
+    cursor: pointer;
+}
+
+/* 좌석 테이블 */
+.SeatsTable {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto 30px;
+    border-collapse: separate;
+    border-spacing: 8px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07);
+}
+
+.SeatsTable td {
+    text-align: center;
+    vertical-align: top;
+    padding: 5px;
+}
+
+/* 좌석 이름 */
+.SeatsTable td > label:first-child {
+    display: inline-block;
+    font-weight: bold;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+/* 좌석 공통 디자인 */
+.SeatFrame {
+    width: 65px;
+    min-height: 48px;
+    margin: 5px auto 12px;
+    padding: 8px 4px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+/* 예매 가능 좌석 */
+#possibleSeatFrame {
+    background-color: #d5f5e3;
+    border: 2px solid #2ecc71;
+    color: #208b50;
+    cursor: pointer;
+}
+
+#possibleSeatFrame:hover {
+    background-color: #a9dfbf;
+    transform: scale(1.05);
+}
+
+/* 매진 좌석 */
+#impossibleSeatFrame {
+    background-color: #fadbd8;
+    border: 2px solid #e74c3c;
+    color: #c0392b;
+    cursor: not-allowed;
+}
+
+/* 좌석 라디오 버튼 */
+.SeatFrame input[type="radio"] {
+    accent-color: #3498db;
+    width: 16px;
+    height: 16px;
+    margin: 0;
+}
+
+/* 선택한 좌석 */
+.SeatFrame:has(input[type="radio"]:checked) {
+    background-color: #3498db !important;
+    border-color: #21618c !important;
+    color: white !important;
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.5);
+}
+
+/* 예매 버튼 */
+input[type="submit"] {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    margin: 25px auto;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #3498db;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+input[type="submit"]:hover {
+    background-color: #2878b5;
+}
+
+/* 모바일 화면 */
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 21px;
+        margin: 15px 0 25px;
+    }
+
+    h2 {
+        font-size: 18px;
+        margin: 25px auto 12px;
+    }
+
+    table:not(.SeatsTable) td {
+        padding: 11px 7px;
+        font-size: 13px;
+    }
+
+    table:not(.SeatsTable) td:first-child {
+        width: 28%;
+    }
+
+    input[type="text"],
+    select {
+        padding: 9px;
+        font-size: 13px;
+    }
+
+    /* 좌석 테이블 */
+    .SeatsTable {
+        border-spacing: 4px;
+        padding: 8px;
+        overflow: visible;
+    }
+
+    .SeatsTable td {
+        padding: 3px 1px;
+    }
+
+    .SeatFrame {
+        width: 48px;
+        min-height: 42px;
+        padding: 5px 2px;
+        font-size: 10px;
+        gap: 2px;
+    }
+
+    .SeatFrame input[type="radio"] {
+        width: 13px;
+        height: 13px;
+    }
+
+    .SeatsTable td > label:first-child {
+        font-size: 11px;
+    }
+
+    input[type="submit"] {
+        font-size: 15px;
+        padding: 13px;
+    }
+}
+
+/* 작은 스마트폰 */
+@media screen and (max-width: 380px) {
+
+    h1 {
+        font-size: 19px;
+    }
+
+    .SeatsTable {
+        border-spacing: 2px;
+        padding: 5px;
+    }
+
+    .SeatFrame {
+        width: 40px;
+        min-height: 38px;
+        font-size: 9px;
+    }
+
+    .SeatsTable td > label:first-child {
+        font-size: 10px;
+    }
+}
