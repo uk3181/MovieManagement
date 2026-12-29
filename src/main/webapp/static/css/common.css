@@ -1,0 +1,226 @@
+@charset "UTF-8";
+
+/* ==============================
+   1. 기본 설정
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Sans KR', sans-serif;
+    background-color: #f5f6fa;
+    color: #333;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+
+/* ==============================
+   2. 제목 설정
+============================== */
+
+/* 메인 제목 */
+h1 {
+    text-align: center;
+    font-size: 26px;
+    color: #222;
+    margin: 20px 0 35px;
+}
+
+/* 소제목 */
+h2 {
+    max-width: 900px;
+    margin: 30px auto 15px;
+    font-size: 20px;
+    color: #34495e;
+    border-left: 5px solid #3498db;
+    padding-left: 12px;
+}
+
+
+/* ==============================
+   3. 테이블 공통 설정
+============================== */
+
+table {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto 30px;
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07);
+}
+
+td {
+    padding: 15px 12px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+/* 테이블 마지막 행 */
+tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* ==============================
+   4. 링크 설정
+============================== */
+
+a {
+    color: #2878d0;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: #15549a;
+    text-decoration: underline;
+}
+
+
+/* ==============================
+   5. 입력 필드 설정
+============================== */
+
+input[type="text"],
+input[type="password"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    max-width: 350px;
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #fff;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+/* 입력 필드 포커스 */
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="number"]:focus,
+select:focus,
+textarea:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 4px rgba(52, 152, 219, 0.3);
+}
+
+
+/* ==============================
+   6. 체크박스 및 라디오 버튼
+============================== */
+
+input[type="checkbox"],
+input[type="radio"] {
+    accent-color: #3498db;
+    cursor: pointer;
+    margin-right: 4px;
+}
+
+
+/* ==============================
+   7. 버튼 설정
+============================== */
+
+button,
+input[type="submit"] {
+    padding: 13px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: #3498db;
+    color: #fff;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background-color: #2878b5;
+}
+
+
+/* ==============================
+   8. 모바일 반응형 설정
+============================== */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 21px;
+        margin: 15px 0 25px;
+    }
+
+    h2 {
+        font-size: 18px;
+        margin: 25px auto 12px;
+    }
+
+    table {
+        width: 100%;
+    }
+
+    td {
+        padding: 12px 6px;
+        font-size: 13px;
+    }
+
+    input[type="text"],
+    input[type="password"],
+    input[type="number"],
+    select,
+    textarea {
+        padding: 9px;
+        font-size: 13px;
+    }
+
+    button,
+    input[type="submit"] {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+}
+
+
+/* ==============================
+   9. 작은 스마트폰 반응형 설정
+============================== */
+
+@media screen and (max-width: 380px) {
+
+    body {
+        padding: 8px;
+    }
+
+    h1 {
+        font-size: 19px;
+    }
+
+    h2 {
+        font-size: 16px;
+    }
+
+    td {
+        padding: 10px 4px;
+        font-size: 12px;
+    }
+}

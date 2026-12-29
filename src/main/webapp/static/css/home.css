@@ -1,0 +1,146 @@
+@charset "UTF-8";
+
+
+/* ==============================
+   1. 기본 설정
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    font-family: 'Noto Sans KR', sans-serif;
+    background-color: #f5f6fa;
+    color: #333;
+
+    display: flex;
+    flex-direction: column;
+
+    min-height: 100vh;
+    overflow: hidden;
+
+    padding: 15px;
+    padding-bottom: 90px;
+}
+
+
+/* ==============================
+   2. 상단 제목 영역
+============================== */
+
+h1 {
+    text-align: center;
+    font-size: 25px;
+    color: #222;
+    margin: 15px 0 5px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 14px;
+    font-weight: normal;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+/* ==============================
+   3. 영화 목록 iframe
+============================== */
+
+.MovieFrame {
+    display: block;
+
+    width: 100%;
+    flex: 1;
+    min-height: 0;
+
+    border: none;
+    border-radius: 10px;
+
+    background-color: #fff;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07);
+}
+
+
+/* ==============================
+   4. 하단 메뉴 영역
+============================== */
+
+.MenuButton {
+    position: fixed;
+    bottom: 0;
+
+    height: 65px;
+    width: 33.333%;
+
+    border: none;
+    border-top: 1px solid #ddd;
+
+    background-color: #fff;
+    color: #34495e;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+/* 첫 번째 버튼 */
+#reserveMenuButton {
+    left: 0;
+}
+
+/* 두 번째 버튼 */
+#reservationMenuButton {
+    left: 33.333%;
+    border-left: 1px solid #eee;
+    border-right: 1px solid #eee;
+}
+
+/* 세 번째 버튼 */
+#cancelMenuButton {
+    right: 0;
+}
+
+/* 버튼 터치 효과 */
+.MenuButton:active {
+    background-color: #eaf2f8;
+    color: #2878d0;
+}
+
+
+/* ==============================
+   5. 작은 스마트폰 대응
+============================== */
+
+@media screen and (max-width: 380px) {
+
+    body {
+        padding: 10px;
+        padding-bottom: 80px;
+    }
+
+    h1 {
+        font-size: 21px;
+        margin-top: 12px;
+    }
+
+    h2 {
+        font-size: 12px;
+        margin-bottom: 15px;
+    }
+
+    .MenuButton {
+        height: 60px;
+        font-size: 12px;
+}
