@@ -19,3 +19,9 @@
 - **Database:** Oracle Database
 - **WAS:** Apache Tomcat
 - **Platform:** 웹 애플리케이션
+
+## 시스템 분석 및 설계
+### 데이터베이스 설계 (ERD)
+### 시퀀스 다이어그램
+### 활동 다이어그램
+### 클래스 다이어그램
