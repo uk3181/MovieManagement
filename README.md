@@ -23,8 +23,9 @@
 ## 시스템 분석 및 설계
 ### 데이터베이스 설계 (ERD)
 #### 논리 ERD
-![./docs/images/diagrams/erd_1.jpg]()
+![](./docs/images/diagrams/erd_1.jpg)
 #### 물리 ERD
+![](./docs/images/diagrams/erd_2.jpg)
 ### 시퀀스 다이어그램
 #### 예매 시스템 시퀀스 다이어그램
 ### 활동 다이어그램
