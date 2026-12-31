@@ -30,6 +30,8 @@
 #### 예매 시스템 시퀀스 다이어그램
 - 영화 목록 조회
 ![](./docs/images/diagrams/sequence_diagram_1_1.jpg)
+- 영화 상세 및 상영 일정 조회
+![](./docs/images/diagrams/sequence_diagram_1_2.jpg)
 ### 활동 다이어그램
 #### 예매 시스템 활동 다이어그램
 - 예매
