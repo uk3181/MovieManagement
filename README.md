@@ -54,11 +54,46 @@ DongnaeEscape/
 │   │   │       └── movie/
 │   │   │           └── management/
 │   │   │               ├── advice/
+│   │   │               │   └── LogAroundAdvice.java
 │   │   │               ├── config/
+│   │   │               │   ├── ProxyConfig.java
+│   │   │               │   ├── RepositoryConfig.java
+│   │   │               │   ├── ServiceConfig.java
+│   │   │               │   └── ServletConfig.java
 │   │   │               ├── controller/
+│   │   │               │   ├── api/
+│   │   │               │   │   ├── proxy/
+│   │   │               │   │   │   └── ApiProxyController.java
+│   │   │               │   │   └── ApiHomeController.java
+│   │   │               │   ├── movie/
+│   │   │               │   │   ├── reservation/
+│   │   │               │   │   │   └── ReservationController.java
+│   │   │               │   │   └── MovieController.java
+│   │   │               │   └── HomeController.java
 │   │   │               ├── entity/
+│   │   │               │   ├── Movie.java
+│   │   │               │   ├── ProxyData.java
+│   │   │               │   ├── Reservation.java
+│   │   │               │   ├── Screening.java
+│   │   │               │   └── Seat.java
 │   │   │               ├── repository/
+│   │   │               │   ├── jdbc/
+│   │   │               │   │   ├── JdbcMovieRepository.java
+│   │   │               │   │   ├── JdbcProxyRepository.java
+│   │   │               │   │   ├── JdbcReservationRepository.java
+│   │   │               │   │   ├── JdbcScreeningRepository.java
+│   │   │               │   │   └── JdbcSeatRepository.java
+│   │   │               │   ├── MovieRepository.java
+│   │   │               │   ├── ProxyRepository.java
+│   │   │               │   ├── ReservationRepository.java
+│   │   │               │   ├── ScreeningRepository.java
+│   │   │               │   └── SeatRepository.java
 │   │   │               └── service/
+│   │   │                   ├── MovieService.java
+│   │   │                   ├── ProxyService.java
+│   │   │                   ├── ReservationService.java
+│   │   │                   ├── ScreeningService.java
+│   │   │                   └── SeatService.java
 │   │   ├── resources/
 │   │   │   └── sql/ # 데이터베이스 기본 설정
 │   │   │       ├── data/
