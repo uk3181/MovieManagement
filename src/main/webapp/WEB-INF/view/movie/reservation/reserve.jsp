@@ -5,7 +5,7 @@
 <html>
 	<head>
 		<meta charset="UTF-8">
-		<title>좌석 선택 및 예매 신청</title>
+		<title>MovieManagement: 좌석 선택 및 예매 신청</title>
         <link rel="stylesheet" href="${pageContext.request.contextPath}/css/common.css">
         <link rel="stylesheet" href="${pageContext.request.contextPath}/css/movie/reservation/reserve.css">
 	</head>
