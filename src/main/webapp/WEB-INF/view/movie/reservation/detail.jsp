@@ -5,7 +5,7 @@
 <html>
 	<head>
 		<meta charset="UTF-8">
-		<title>예매 내역 조회</title>
+		<title>MovieManagement: 예매 내역 조회</title>
 		<script src="${pageContext.request.contextPath}/js/movie/reservation/detail.js" defer>
 		</script>
         <link rel="stylesheet" href="${pageContext.request.contextPath}/css/common.css">
