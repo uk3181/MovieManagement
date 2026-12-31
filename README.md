@@ -54,7 +54,7 @@ DongnaeEscape/
 │   │   │       └── movie/
 │   │   │           └── management/
 │   │   │               ├── advice/
-│   │   │               │   └── LogAroundAdvice.java
+│   │   │               │   └── LogAroundAdvice.java # 로그 기록 around advice
 │   │   │               ├── config/
 │   │   │               │   ├── ProxyConfig.java # 프록시 관련 configuration
 │   │   │               │   ├── RepositoryConfig.java # repository 관련 configuration
@@ -96,7 +96,7 @@ DongnaeEscape/
 │   │   │                   └── SeatService.java # 좌석 관련 service
 │   │   ├── resources/
 │   │   │   └── sql/ # 데이터베이스 기본 설정
-│   │   │       ├── data/
+│   │   │       ├── data/ # 각 데이터를 저장함.
 │   │   │       │   ├── movie.sql # 영화 정보를 저장함.
 │   │   │       │   ├── screening.sql # 상영 정보를 저장함.
 │   │   │       │   └── seat.sql # 좌석 정보를 저장함.
@@ -126,13 +126,13 @@ DongnaeEscape/
 │   │           ├── css/
 │   │           │   ├── movie/
 │   │           │   │   └── reservation/
-│   │           │   │       └── reserve.css
-│   │           │   ├── common.css
-│   │           │   └── home.css
+│   │           │   │       └── reserve.css # 좌석 선택 및 예매 신청 페이지 스타일 시트
+│   │           │   ├── common.css # 공통 사항 스타일 시트
+│   │           │   └── home.css # 기본 페이지 스타일 시트
 │   │           └── js/
 │   │               ├── movie/
 │   │               │   └── reservation/
-│   │               │       └── detail.js
+│   │               │       └── detail.js # 영화 목록 조회 페이지 스타일 시트
 │   │               └── home.js
 │   └── test/
 │       ├── java/
