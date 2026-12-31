@@ -5,7 +5,7 @@
 <html>
 	<head>
 		<meta charset="UTF-8">
-		<title>예매 취소</title>
+		<title>MovieManagement: 예매 취소</title>
         <link rel="stylesheet" href="${pageContext.request.contextPath}/css/common.css">
 	</head>
 	<body>
