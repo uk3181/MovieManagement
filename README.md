@@ -36,5 +36,4 @@
 - 예매 취소
 ### 클래스 다이어그램
 #### 예매 시스템 클래스 다이어그램
-- 예매
-- 예매 취소
+![](./docs/images/diagrams/class_diagram_1.jpg)
