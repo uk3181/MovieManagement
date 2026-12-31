@@ -123,17 +123,17 @@ DongnaeEscape/
 │   │       │   ├── dispatcher-servlet.xml
 │   │       │   └── web.xml
 │   │       └── static/
-│   │           ├── css/
+│   │           ├── css/ # 스타일 시트
 │   │           │   ├── movie/
 │   │           │   │   └── reservation/
 │   │           │   │       └── reserve.css # 좌석 선택 및 예매 신청 페이지 스타일 시트
 │   │           │   ├── common.css # 공통 사항 스타일 시트
 │   │           │   └── home.css # 기본 페이지 스타일 시트
-│   │           └── js/
+│   │           └── js/ # JavaScript
 │   │               ├── movie/
 │   │               │   └── reservation/
-│   │               │       └── detail.js # 영화 목록 조회 페이지 스타일 시트
-│   │               └── home.js
+│   │               │       └── detail.js # 영화 목록 조회 페이지 관련 코드
+│   │               └── home.js # 기본 페이지 관련 코드
 │   └── test/
 │       ├── java/
 │       └── resources/
