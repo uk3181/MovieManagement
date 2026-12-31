@@ -5,7 +5,7 @@
 <html>
 	<head>
 		<meta charset="UTF-8">
-		<title>프록시 정보 조회</title>
+		<title>API: 프록시 정보 조회</title>
 	</head>
 	<body>
 		<h1>프록시 정보 조회</h1>
