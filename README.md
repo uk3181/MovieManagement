@@ -109,17 +109,17 @@ DongnaeEscape/
 │   │       │   ├── view/
 │   │       │   │   ├── api/
 │   │       │   │   │   └── proxy/
-│   │       │   │   │       ├── detail.jsp
-│   │       │   │   │       └── list.jsp
+│   │       │   │   │       ├── detail.jsp # 프록시 정보 조회 페이지
+│   │       │   │   │       └── list.jsp # 프록시 목록 조회 페이지
 │   │       │   │   ├── movie/
 │   │       │   │   │   ├── reservation/
-│   │       │   │   │   │   ├── cancel.jsp
-│   │       │   │   │   │   ├── detail.jsp
-│   │       │   │   │   │   ├── reserve.jsp
-│   │       │   │   │   │   └── result.jsp
-│   │       │   │   │   ├── detail.jsp
-│   │       │   │   │   └── list.jsp
-│   │       │   │   └── home.jsp
+│   │       │   │   │   │   ├── cancel.jsp # 예매 취소 페이지
+│   │       │   │   │   │   ├── detail.jsp # 예매 내역 조회 페이지
+│   │       │   │   │   │   ├── reserve.jsp # 좌석 선택 및 예매 신청 페이지
+│   │       │   │   │   │   └── result.jsp # 예매 신청 결과 페이지
+│   │       │   │   │   ├── detail.jsp # 영화 상세 및 상영 일정 조회 페이지
+│   │       │   │   │   └── list.jsp # 영화 목록 조회 페이지
+│   │       │   │   └── home.jsp # 기본 페이지
 │   │       │   ├── dispatcher-servlet.xml
 │   │       │   └── web.xml
 │   │       └── static/
