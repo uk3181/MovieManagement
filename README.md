@@ -56,50 +56,50 @@ DongnaeEscape/
 │   │   │               ├── advice/
 │   │   │               │   └── LogAroundAdvice.java
 │   │   │               ├── config/
-│   │   │               │   ├── ProxyConfig.java
-│   │   │               │   ├── RepositoryConfig.java
-│   │   │               │   ├── ServiceConfig.java
-│   │   │               │   └── ServletConfig.java
-│   │   │               ├── controller/
+│   │   │               │   ├── ProxyConfig.java # 프록시 관련 configuration
+│   │   │               │   ├── RepositoryConfig.java # repository 관련 configuration
+│   │   │               │   ├── ServiceConfig.java # # service 관련 configuration
+│   │   │               │   └── ServletConfig.java # servlet 관련 configuration
+│   │   │               ├── controller/ # controller
 │   │   │               │   ├── api/
 │   │   │               │   │   ├── proxy/
-│   │   │               │   │   │   └── ApiProxyController.java
-│   │   │               │   │   └── ApiHomeController.java
+│   │   │               │   │   │   └── ApiProxyController.java # api 중 프록시 관련 controller
+│   │   │               │   │   └── ApiHomeController.java # api 관련 controller
 │   │   │               │   ├── movie/
 │   │   │               │   │   ├── reservation/
-│   │   │               │   │   │   └── ReservationController.java
-│   │   │               │   │   └── MovieController.java
-│   │   │               │   └── HomeController.java
-│   │   │               ├── entity/
-│   │   │               │   ├── Movie.java
-│   │   │               │   ├── ProxyData.java
-│   │   │               │   ├── Reservation.java
-│   │   │               │   ├── Screening.java
-│   │   │               │   └── Seat.java
-│   │   │               ├── repository/
-│   │   │               │   ├── jdbc/
+│   │   │               │   │   │   └── ReservationController.java # 예매 관련 controller
+│   │   │               │   │   └── MovieController.java # 영화 관련 controller
+│   │   │               │   └── HomeController.java # 홈 controller
+│   │   │               ├── entity/ # entity
+│   │   │               │   ├── Movie.java # 영화 정보
+│   │   │               │   ├── ProxyData.java # 프록시 정보
+│   │   │               │   ├── Reservation.java # 예매 정보
+│   │   │               │   ├── Screening.java # 상영 정보
+│   │   │               │   └── Seat.java # 좌석 정보
+│   │   │               ├── repository/ # repository
+│   │   │               │   ├── jdbc/ # JDBC 기술을 활용한 repository
 │   │   │               │   │   ├── JdbcMovieRepository.java
 │   │   │               │   │   ├── JdbcProxyRepository.java
 │   │   │               │   │   ├── JdbcReservationRepository.java
 │   │   │               │   │   ├── JdbcScreeningRepository.java
 │   │   │               │   │   └── JdbcSeatRepository.java
-│   │   │               │   ├── MovieRepository.java
-│   │   │               │   ├── ProxyRepository.java
-│   │   │               │   ├── ReservationRepository.java
-│   │   │               │   ├── ScreeningRepository.java
-│   │   │               │   └── SeatRepository.java
-│   │   │               └── service/
-│   │   │                   ├── MovieService.java
-│   │   │                   ├── ProxyService.java
-│   │   │                   ├── ReservationService.java
-│   │   │                   ├── ScreeningService.java
-│   │   │                   └── SeatService.java
+│   │   │               │   ├── MovieRepository.java # 영화 관련 repository
+│   │   │               │   ├── ProxyRepository.java # 프록시 관련 repository
+│   │   │               │   ├── ReservationRepository.java # 예매 관련 repository
+│   │   │               │   ├── ScreeningRepository.java # 상영 관련 repository
+│   │   │               │   └── SeatRepository.java # 좌석 관련 repository
+│   │   │               └── service/ # service
+│   │   │                   ├── MovieService.java # 영화 관련 service
+│   │   │                   ├── ProxyService.java # 프록시 관련 service
+│   │   │                   ├── ReservationService.java # 예매 관련 service
+│   │   │                   ├── ScreeningService.java # 상영 관련 service
+│   │   │                   └── SeatService.java # 좌석 관련 service
 │   │   ├── resources/
 │   │   │   └── sql/ # 데이터베이스 기본 설정
 │   │   │       ├── data/
-│   │   │       │   ├── movie.sql
-│   │   │       │   ├── screening.sql
-│   │   │       │   └── seat.sql
+│   │   │       │   ├── movie.sql # 영화 정보를 저장함.
+│   │   │       │   ├── screening.sql # 상영 정보를 저장함.
+│   │   │       │   └── seat.sql # 좌석 정보를 저장함.
 │   │   │       ├── table.sql # 각종 테이블을 생성함.
 │   │   │       └── tablespace.sql # 테이블스페이스를 생성함.
 │   │   └── webapp/
