@@ -36,6 +36,8 @@
 ![](./docs/images/diagrams/sequence_diagram_1_3.jpg)
 - 예매 신청
 ![](./docs/images/diagrams/sequence_diagram_1_4.jpg)
+- 예매 취소
+![](./docs/images/diagrams/sequence_diagram_1_5.jpg)
 ### 활동 다이어그램
 #### 예매 시스템 활동 다이어그램
 - 예매
