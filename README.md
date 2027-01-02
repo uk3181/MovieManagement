@@ -32,10 +32,8 @@
 ![](./docs/images/diagrams/sequence_diagram_1_1.jpg)
 - 영화 상세 및 상영 일정 조회
 ![](./docs/images/diagrams/sequence_diagram_1_2.jpg)
-- 좌석 선택
+- 좌석 선택 및 예매 신청
 ![](./docs/images/diagrams/sequence_diagram_1_3.jpg)
-- 예매 신청
-![](./docs/images/diagrams/sequence_diagram_1_4.jpg)
 - 예매 취소
 ![](./docs/images/diagrams/sequence_diagram_1_5.jpg)
 ### 활동 다이어그램
